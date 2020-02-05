@@ -7,7 +7,7 @@
 
 **3. Books (2/13/2020, 2 Days)**
 * All users can search by title, or author
-* Logged in users can save books to their bookshelves
+* Users can view book show pages
 
 **4. Bookshelves (2/15/2020, 2 Days)**
 * Logged in users can create, edit, and remove their own bookshelves
@@ -19,6 +19,7 @@
 * Logged in users can post reviews and ratings for books
 * Reviewing/rating will add it to a user's read shelf
 * Logged in users can see other users's ratings and reviews
+* An average review school will be displayed as well as the total number of reviews
 
 **6. Read Status (will read, have read, etc.) (2/19/2020, 2 Days)**
 * Logged in users can see details about that book's status
@@ -30,6 +31,8 @@
 **8. Bonus: Search across multiple models**
 
 **9. Bonus: Tags**
+* allow multiple tags
+* enable searching across tags
 
 _Note: All application features will also have:_
 * _Adequate styling_
