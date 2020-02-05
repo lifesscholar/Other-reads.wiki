@@ -9,7 +9,6 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| bookshelf_ids   | array     | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * index on `email, unique: true`
@@ -19,23 +18,23 @@
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| title           | string    | not null, indexed, unique      |
+| title           | string    | not null, indexed      |
 | author_id       | integer   | not null, indexed, foreign key |
 | description     | string    |                                |
 | published_date  | date      |                                |
 | cover_image_url | string    |                                |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
-* index on `title, unique: true`
-* index on `author_id, unique: true`
+* index on `title`
+* index on `author_id`
+* index on `{title, author}, unique: true`
 
-## Bookshelves
+## Shelves
 | Column Name | Data Type | Details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | shelf_name  | string    | not null, indexed, unique |
 | description | string    | not null                  |
-| book_ids    | array     |                           |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 * index on `shelf_name, unique: true`
@@ -45,12 +44,12 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| bookshelf_id | string    | not null, indexed, foreign key |
+| shelf_id | string    | not null, indexed, foreign key |
 | book_id      | string    | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * joins table for Bookshelves and Books
-* index on `bookshelf_id` referencing `bookshelves`
+* index on `shelf_id` referencing `shelves`
 * index on `book_id` referencing '`books`
 
 ## Reviews
