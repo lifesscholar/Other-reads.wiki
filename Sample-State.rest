@@ -1,0 +1,124 @@
+{
+  "entities": {
+    "users": {
+      "1": {
+        "id": 1,
+        "first_name": "John",
+        "last_name": "Smith",
+        "email": "j-smith@gmail.com",
+        "book_ids": [
+          2,
+          3,
+          4
+        ],
+        "shelf_ids": [
+          1
+        ],
+        "review_ids": [
+          22,
+          24
+        ]
+      },
+      "2": {
+        "id": 2,
+        "first_name": "Joe",
+        "last_name": "Johnson",
+        "email": "joe.johnson@aol.com",
+        "book_ids": [
+          3,
+          4,
+          6
+        ],
+        "shelf_ids": [
+          3
+        ],
+        "review_ids": [
+          7
+        ]
+      }
+    },
+    "books": {
+      "2": {
+        "id": 2,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "Description": "A poignant tale of loss in the Jazz Age",
+        "cover_image_url": "image/gastsbybook/",
+        "published_date": "1925-04-10T00:00:00.000Z"
+      },
+      "3": {
+        "id": 3,
+        "title": "The Fellowship of the Ring",
+        "author": "J.R.R. Tolkien",
+        "Description": "The foundational fantasy tale about a young hobbit trying to stop a dark lord.",
+        "cover_image_url": "image/thefellowshipofthering/",
+        "published_date": "1954-07-29T00:00:00.000Z"
+      },
+      "4": {
+        "id": 4,
+        "title": "The Two Towers",
+        "author": "J.R.R. Tolkien",
+        "Description": "The continuation of the foundational fantasy tale",
+        "cover_image_url": "image/thetwotowers/",
+        "published_date": "1954-11-11T00:00:00.000Z"
+      },
+      "6": {
+        "id": 6,
+        "title": "The Return of the King",
+        "author": "J.R.R. Tolkien",
+        "Description": "The conclusion of the foundational fantasy tale",
+        "cover_image_url": "image/thereturnoftheking/",
+        "published_date": "1955-10-20T00:00:00.000Z"
+      }
+    },
+    "shelves": {
+      "1": {
+        "id": 1,
+        "shelf_name": "to read",
+        "description": "to read list"
+      },
+      "3": {
+        "id": 3,
+        "shelf_name": "favorites",
+        "description": "my favorite books"
+      }
+    },
+    "reviews": {
+      "7": {
+        "id": 7,
+        "user_id": 2,
+        "book_id": 6,
+        "body": "A thrilling conclusion to the story!",
+        "rating": 5
+      },
+      "22": {
+        "id": 22,
+        "user_id": 1,
+        "book_id": 2,
+        "body": "It's overrated!",
+        "rating": 2
+      },
+      "24": {
+        "id": 24,
+        "user_id": 1,
+        "book_id": 4,
+        "body": "It takes me back to a simpler time",
+        "rating": 4
+      }
+    }
+  },
+  "ui": {
+    "loading": true
+  },
+  "errors": {
+    "login": [
+      "Incorrect username or password"
+    ],
+    "review_form": [
+      "title cannot be blank"
+    ]
+  },
+  "session": {
+    "currentUser": 1
+  }
+}
