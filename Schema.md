@@ -18,7 +18,7 @@
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| title           | string    | not null, indexed      |
+| title           | string    | not null, indexed              |
 | author_id       | integer   | not null, indexed, foreign key |
 | description     | string    |                                |
 | published_date  | date      |                                |
@@ -28,6 +28,14 @@
 * index on `title`
 * index on `author_id`
 * index on `{title, author}, unique: true`
+
+## Genres
+| Column Name     | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary key          |
+| title           | string    | not null, indexed              |
+| description     | string    |                                |
+
 
 ## Shelves
 | Column Name | Data Type | Details                   |
@@ -44,7 +52,7 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| shelf_id | string    | not null, indexed, foreign key |
+| shelf_id     | string    | not null, indexed, foreign key |
 | book_id      | string    | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
