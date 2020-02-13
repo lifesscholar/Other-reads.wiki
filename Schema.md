@@ -19,7 +19,7 @@
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
 | title           | string    | not null, indexed              |
-| author_id       | integer   | not null, indexed, foreign key |
+| author.         | string.   | not null, indexed,             |
 | description     | string    |                                |
 | published_date  | date      |                                |
 | cover_image_url | string    |                                |
@@ -36,6 +36,15 @@
 | title           | string    | not null, indexed              |
 | description     | string    |                                |
 
+## Genre-Book Joins Table
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| book_id     | integer   | not null, foreign key |
+| genre_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+* connects `books` and `genres`
 
 ## Shelves
 | Column Name | Data Type | Details                   |
