@@ -19,7 +19,7 @@
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
 | title           | string    | not null, indexed              |
-| author.         | string.   | not null, indexed,             |
+| author          | string    | not null, indexed,             |
 | description     | string    |                                |
 | published_date  | date      |                                |
 | cover_image_url | string    |                                |
