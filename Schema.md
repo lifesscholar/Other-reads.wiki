@@ -47,13 +47,14 @@
 * connects `books` and `genres`
 
 ## Shelves
-| Column Name | Data Type | Details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| shelf_name  | string    | not null, indexed, unique |
-| description | string    | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| Column Name | Data Type | Details                                |
+|-------------|-----------|----------------------------------------|
+| id          | integer   | not null, primary key                  |
+| user_id     | integer   | not null, indexed, unique, foreign key |
+| shelf_name  | string    | not null, indexed, unique              |
+| description | string    | not null                               |
+| created_at  | datetime  | not null                               |
+| updated_at  | datetime  | not null                               |
 * index on `shelf_name, unique: true`
 * index on `book_ids elements, unique: {scope: book_ids}`
 
