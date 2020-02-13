@@ -9,7 +9,7 @@ Components are organized as follows:
 The following routes, defined in `App`, will render as Main Components, between the `NavBar` and `Footer`:
 
 * /
-  * If logged in: Home page, with SignOut button.
+  * If logged in: Home page, with SignOut button and search form.
   * If logged out: Home page, with Sign In and Sign Up buttons
 * /log_in
   * SessionForm
