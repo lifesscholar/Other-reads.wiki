@@ -21,7 +21,6 @@
 | title           | string    | not null, indexed              |
 | author          | string    | not null, indexed              |
 | description     | string    |                                |
-| published_date  | date      |                                |
 | cover_image_url | string    |                                |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
