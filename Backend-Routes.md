@@ -6,12 +6,12 @@ only: [:create, :show]
 * POST /api/users - signup
 * GET /api/user/:user_id - gets user's information
 #### shelves (Only the user's)
-* GET /api/user/shelves - get all of user's shelves (My Books)
-* GET /api/user/shelves/:id - get a specific shelf
-* POST /api/user/shelves - creates a new shelf
-* DELETE /api/user/shelves/:id - destroys a non-default shelf
-* PATCH /api/user/shelves/:id - updates a shelf
-* PUT /api/user/shelves/:id - updates a shelf
+* GET /api/user/:user_id/shelves - get all of user's shelves (My Books)
+* GET /api/user/:user_id/shelves/:id - get a specific shelf
+* POST /api/user/:user_id/shelves - creates a new shelf
+* DELETE /api/user/:user_id/shelves/:id - destroys a non-default shelf
+* PATCH /api/user/:user_id/shelves/:id - updates a shelf
+* PUT /api/user/:user_id/shelves/:id - updates a shelf
 
 ### session
 only: [:create, :destroy]
