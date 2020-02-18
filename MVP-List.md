@@ -8,7 +8,6 @@
 **3. Books (2/13/2020, 2 Days)**
 * All users can search by title, or author
 * Users can view book show pages
-* Add Google Books API for seed data
 
 **4. Bookshelves (2/15/2020, 2 Days)**
 * Logged in users can create, edit, and remove their own bookshelves
